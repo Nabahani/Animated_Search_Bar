@@ -1,0 +1,58 @@
+body {
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: aliceblue;
+}
+
+.search-bar-container {
+    position: relative;
+    width: 350px;
+    display: flex;
+    align-items: center;
+    height: 60px;
+    border-radius: 60px;
+    box-shadow: 6px 6px 10px rgba(0, 0, 0, .2), -6px -6px 10px rgba(255, 255, 255, .7);
+    transition: width 1.5s;
+}
+
+.magnifier {
+    position: absolute;
+    left: 20px;
+    width: 25px;
+    cursor: pointer;
+}
+
+.input {
+    width: 100%;
+    margin: 10px 50px;
+    background-color: transparent;
+    border: none;
+    outline: none;
+    color: rgba(100, 100, 100);
+    transition: width .4s;
+    transition-delay: .2s;
+}
+
+.mic-icon {
+    position: absolute;
+    right: 20px;
+    width: 30px;
+    cursor: pointer;
+    transition: width .4s;
+    transition-delay: .6s;
+}
+
+.active.search-bar-container {
+    width: 60px;
+}
+
+.active .input {
+    width: 0;
+}
+
+.active .mic-icon {
+    width: 0;
+}
